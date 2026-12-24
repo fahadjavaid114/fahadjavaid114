@@ -14,6 +14,9 @@ I turn real-world problems into practical software. My work spans Software Devel
 | [Sada Compiler](https://github.com/fahadjavaid114/Sada-Compiler) | Roman Urdu programming language and compiler with Flex, Bison, TAC optimization, and LLVM | [Live demo](https://sada-compiler.vercel.app) |
 | [Urdu Podcast Emotion Classifier](https://github.com/fahadjavaid114/Urdu-Podcast-Emotion-Analysis-and-Classifier) | Urdu transcript classification using MiniLM embeddings and PyTorch | [Live demo](https://urdu-podcast-emotion-analysis-and-classifier-dkgh7mvjjwd8thvq6.streamlit.app/) |
 | [FAST Academic Hub](https://github.com/fahadjavaid114/FAST-Academic-Hub) | Full-stack academic portal prototype with React, Express, and MongoDB | [Live demo](https://fast-academic-hub.vercel.app/) |
+| [GameStore](https://github.com/fahadjavaid114/GameStore_CSharp-SQL) | C# and SQL Server desktop store with a browser-based catalog and order-management demo | [Live demo](https://gamestore-web-ve92.onrender.com) |
+| [Handwritten Character Recognition](https://github.com/fahadjavaid114/CodeAlpha_Tasks_HandwrittenCharacterRecognition) | 62-class handwritten character recognition using a trained CNN and interactive drawing canvas | [Live demo](https://handwritten-character-recognition-fahad.streamlit.app/) |
+| [Task Graph Analyzer](https://github.com/fahadjavaid114/Task-Graph-Analyzer-Parallel-and-Distributed-Computing) | Dependency graph analysis with critical-path calculation and parallel scheduling visualization | [Live demo](https://task-graph-analyzer-fahad.streamlit.app/) |
 
 ## Currently building
 
