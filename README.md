@@ -3,7 +3,7 @@
 **AI/ML · Data Science · Software Development**  
 Computer Science at FAST-NUCES · Class of 2027
 
-I enjoy turning real-world problems into practical software. My work spans general software engineering and full-stack web development, as well as machine learning, computer vision, interactive dashboards, and systems programming.
+I turn real-world problems into practical software. My work spans Software Development, Artificial Intelligence, Data Science, Machine Learning, Computer Vision, Personalized Softwares, and Systems Programming.
 
 ## Featured projects
 
