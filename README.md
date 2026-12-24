@@ -11,7 +11,7 @@ I turn real-world problems into practical software. My work spans Software Devel
 | --- | --- | --- |
 | [ShuttleVision](https://github.com/fahadjavaid114/ShuttleVision) | Badminton video analysis with player tracking, movement heatmaps, and rally review | [Live demo](https://shuttlevision-fahad.vercel.app) |
 | [LahoreAir](https://github.com/fahadjavaid114/LahoreAir) | Air-quality dashboard with 72-hour AQI forecasting and model evaluation | [Live demo](https://lahoreair-frontend.onrender.com) |
-| [Sada Compiler](https://github.com/fahadjavaid114/Sada-Compiler) | Roman Urdu programming language and compiler with Flex, Bison, TAC optimization, and LLVM | [Playground](https://sada-compiler.vercel.app) |
+| [Sada Compiler](https://github.com/fahadjavaid114/Sada-Compiler) | Roman Urdu programming language and compiler with Flex, Bison, TAC optimization, and LLVM | [Live demo](https://sada-compiler.vercel.app) |
 | [Urdu Podcast Emotion Classifier](https://github.com/fahadjavaid114/Urdu-Podcast-Emotion-Analysis-and-Classifier) | Urdu transcript classification using MiniLM embeddings and PyTorch | [Live demo](https://urdu-podcast-emotion-analysis-and-classifier-dkgh7mvjjwd8thvq6.streamlit.app/) |
 | [FAST Academic Hub](https://github.com/fahadjavaid114/FAST-Academic-Hub) | Full-stack academic portal prototype with React, Express, and MongoDB | [Live demo](https://fast-academic-hub.vercel.app/) |
 
